@@ -130,6 +130,29 @@ No Python package dependencies — stdlib only.
 
 ---
 
+## Example Outputs
+
+The `examples/` directory contains real outputs from the Carnival 2026 operation:
+
+### Daily tide chart
+![Daily tide chart — Feb 14, 2026](examples/mare_2026-02-14.png)
+
+### Compiled tide chart (full period)
+![Compiled tide — Feb 12–18, 2026](examples/mare_compilado_2026-02-12_a_2026-02-18.png)
+
+### Combined tide + wave chart
+![Combined tide and wave — Feb 12–18, 2026](examples/mare_ondas_compilado_2026-02-12_a_2026-02-18.png)
+
+### Civil Defense bulletins
+Real bulletins generated for the operation (`examples/bulletins_carnival_2026.txt`):
+
+```
+Para amanhã (14/02), espera-se ondas de Sudeste com altura de até 1,10 m. Maré e ondas com valores dentro da normalidade. Há coincidência entre pico de onda e maré alta. Risco moderado.
+Para amanhã (17/02), espera-se ondas de Sudeste com altura de até 0,92 m. Maré com valores altos, mas ondas dentro da normalidade. Há coincidência entre pico de onda e maré alta. Risco moderado.
+```
+
+---
+
 ## Sample Data
 
 The `data/` directory contains sample files from the Carnival 2026 operation covering Salvador, Bahia (Feb 12–18, 2026):
